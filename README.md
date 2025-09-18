@@ -8,3 +8,4 @@ Run `export OPENAI_API_KEY=[your openai api key]`
 2. Then go to https://ape.llm.phd/ to run the agent tasks
 
 All implementations are in math_agent dir. The main implementation is agent.py
+default port: http://localhost:3000/
